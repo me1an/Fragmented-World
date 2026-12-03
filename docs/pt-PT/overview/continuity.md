@@ -21,3 +21,5 @@ Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidato
 2026-12-03 — FW-PROP-002: matriz dos quinze candidatos, objetivo, capacidades, combate, puzzle, corrida, limites e checklist; 0/15 aprovações integrais. Próximo passo: revisão pelo utilizador, sem escolher oito antecipadamente. [FW-PROP-002](../game-design/artifact-approval-checklist.md).
 
 2026-12-03 — FW-PROP-003: pedido de equipamento/armas com ligação ao artefacto; modelo híbrido recomendado, alternativas e exemplos, sem aprovação. Revisão em paralelo com checklist dos quinze domínios. [FW-PROP-003](../game-design/artifact-equipment.md).
+
+2026-12-03 — FW-PROP-003: revisão do híbrido integrado/manifestado, sem equipamento físico independente; benefícios ocultos até equipar ou revelar em local especial. Proposta em discussão; regras por definir.

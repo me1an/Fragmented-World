@@ -32,3 +32,11 @@ Proposal: find cores/materials and discover equipment patterns; adapt equipment 
 Ensure basic artefact use without advanced equipment, autonomy against resistant bosses, defence, puzzle and racing options for all domains. Verify that equipment and domain complement each other without turning mandatory puzzles into loot gates or racing advantages into checkpoint bypass. No implementation approved.
 
 [FW-PROP-001](artifact-domain-boundaries.md) · [FW-PROP-002](artifact-approval-checklist.md) · [Artefacts](../systems/artifacts.md).
+
+## Revision 2026-12-03 — Unified manifestation and revelation
+
+User evidence: all equipment linked to the artefact as its own armour; hybrid model; remove standalone physical equipment; loot with name and support limit; “so saberia os bonus digamos assim quando equipasse” (bonuses only known upon equipping) and “ou ao revela-la em algum sitio especial” (or reveal it at a special location).
+
+Direction under discussion: every equipped piece belongs to the artefact manifestation, whether integrated (world-found substrate) or directly manifested. Earlier standalone physical option set aside, history preserved. Before linkage, show name and support limit; benefits unknown. Structural support is not damage, current reserve or maximum artefact capacity.
+
+Two candidate revelation routes: equip/integrate the piece or analyse it at a special location (working name: Resonance Sanctuary). The location allows inspection of benefits for the current artefact without replacing equipped gear; no standalone functional equipment. Domain- and piece-function-dependent benefits are a hypothesis. Recommended: revelation does not change benefits and re-equipping does not enable free rerolls. Persistence, cost, access, benefit generation, affinities, support, overload, slots and formulas TBD. No implementation or full approval inferred.

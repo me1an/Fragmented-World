@@ -32,3 +32,11 @@ Proposta: encontrar núcleos/materiais e descobrir padrões de equipamento; adap
 Garantir utilização básica do artefacto sem equipamento avançado, autonomia contra bosses resistentes, opções de defesa, puzzle e corrida em todos os domínios. Validar que equipamento e domínio complementam-se sem transformar puzzles obrigatórios em requisitos de loot ou criar vantagens de corrida que ignorem checkpoints. Sem implementação aprovada.
 
 [FW-PROP-001](artifact-domain-boundaries.md) · [FW-PROP-002](artifact-approval-checklist.md) · [Artefactos](../systems/artifacts.md).
+
+## Revisão 2026-12-03 — Manifestação unificada e revelação
+
+Evidência do utilizador: todos os equipamentos ligados ao artefacto como uma armadura do próprio artefacto; modelo híbrido; retirar equipamento físico independente; loot com nome e limite de suporte; «so saberia os bonus digamos assim quando equipasse» e «ou ao revela-la em algum sitio especial».
+
+Direção em discussão: todas as peças equipadas pertencem à manifestação do artefacto, sejam integradas (substrato encontrado no mundo) ou manifestadas diretamente. A opção física independente anterior fica preterida, preservando o histórico. Antes da ligação, apresentar nome e limite de suporte; benefícios desconhecidos. O limite estrutural não equivale a dano, reserva ou capacidade máxima do artefacto.
+
+Duas vias candidatas de revelação: equipar/integrar a peça ou analisá-la num local especial (nome provisório: Santuário de Ressonância). O local permite conhecer os benefícios para o artefacto atual sem substituir a peça equipada; não concede equipamento funcional independente. Benefícios dependentes do domínio e função da peça são hipótese. Recomenda-se que a revelação não altere os benefícios e que reequipar não permita reroll gratuito. Persistência, custo, acesso, geração dos benefícios, afinidades, suporte, sobrecarga, slots e fórmulas por decidir. Nenhuma implementação ou aprovação integral inferida.
