@@ -41,3 +41,5 @@ Referências: [Artefactos](../systems/artifacts.md) · [Registo integral](../arc
 ## Análise individual
 
 - [FW-DOM-001 — Gravidade](domains/gravity.md) — proposta em discussão.
+
+- [FW-DOM-002 — Espaço](domains/space.md) — proposta em discussão.

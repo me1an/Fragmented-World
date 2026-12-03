@@ -13,3 +13,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — Proposal FW-PROP-001 recorded for review of fifteen domains. Next: discuss boundaries and validate autonomy before selecting catalogue. No new approval. [FW-PROP-001](../game-design/artifact-domain-boundaries.md).
 
 2026-12-03 — FW-DOM-001: Gravity, seven candidate operations, boundaries and vector experiment. No new approval; actual combat validation pending. Next domain: Space. [FW-DOM-001](../game-design/domains/gravity.md).
+
+2026-12-03 — FW-DOM-002: Space, six candidate operations, boundaries and effective-distance experiment. No new approval; actual combat validation pending. Next domain: Time. [FW-DOM-002](../game-design/domains/space.md).

@@ -11,3 +11,5 @@ Experiências: criação de habilidade; cinco pilares; capacidade, reserva e Res
 [Inventário dos recursos visuais](../../../assets/concepts/README.md) · [HTML](../../../tools/design-lab/index.html).
 
 [Experiência de Gravidade](../../../tools/design-lab/gravity.html) — modelo vetorial experimental FW-DOM-001; abrir localmente.
+
+[Experiência de Espaço](../../../tools/design-lab/space.html) — modelo experimental de distância efetiva FW-DOM-002; abrir localmente.

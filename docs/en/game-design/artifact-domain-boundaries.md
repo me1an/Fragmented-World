@@ -41,3 +41,5 @@ References: [Artefacts](../systems/artifacts.md) · [Complete log](../archive/pr
 ## Individual analysis
 
 - [FW-DOM-001 — Gravity](domains/gravity.md) — proposal under discussion.
+
+- [FW-DOM-002 — Space](domains/space.md) — proposal under discussion.

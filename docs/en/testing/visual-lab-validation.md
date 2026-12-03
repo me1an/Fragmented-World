@@ -18,3 +18,8 @@ Status: partial validation. 11 pure JavaScript model assertions executed during 
 ## FW-DOM-001
 
 Five checks of an equivalent JavaScript vector model executed: attraction, repulsion, 90° orientation, neutralization and full resistance; 5/5 passed. HTML file not executed in browser. Not combat validation.
+
+
+## FW-DOM-002
+
+Six assertions of the exact pure JavaScript distance function embedded in space.html executed: normal, contraction, expansion, eligible connection, invalid destination and unmet checkpoints; 6/6 passed. Browser rendering and gameplay not validated.

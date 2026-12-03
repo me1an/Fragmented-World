@@ -13,3 +13,5 @@ Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidato
 2026-12-03 — Proposta FW-PROP-001 registada para revisão dos quinze domínios. Próximo passo: discutir fronteiras e validar autonomia antes de selecionar catálogo. Nenhuma aprovação nova. [FW-PROP-001](../game-design/artifact-domain-boundaries.md).
 
 2026-12-03 — FW-DOM-001: Gravidade, sete operações candidatas, limites e experiência vetorial. Nenhuma nova aprovação; validação de combate real pendente. Próximo domínio: Espaço. [FW-DOM-001](../game-design/domains/gravity.md).
+
+2026-12-03 — FW-DOM-002: Espaço, seis operações candidatas, limites e experiência de distância efetiva. Nenhuma nova aprovação; validação de combate real pendente. Próximo domínio: Tempo. [FW-DOM-002](../game-design/domains/space.md).

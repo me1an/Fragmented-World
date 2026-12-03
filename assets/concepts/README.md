@@ -11,3 +11,5 @@ FW-AST-001 · Concept / Conceito · All SVG originals created for this documenta
 - [Boss progression / Progressão](boss-threat.svg) — 1200 × 460, SVG, concept / conceito
 
 - [Gravity field / Campo gravitacional](gravity-field.svg) — 1200 × 460, SVG, FW-DOM-001, concept / conceito.
+
+- [Space geometry / Geometria espacial](space-geometry.svg) — 1200 × 460, SVG, FW-DOM-002, concept / conceito.

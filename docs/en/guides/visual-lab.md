@@ -11,3 +11,5 @@ Experiments: skill creation; five pillars; capacity, reserve and Resonance; Attu
 [Visual asset inventory](../../../assets/concepts/README.md) · [HTML](../../../tools/design-lab/index.html).
 
 [Gravity experiment](../../../tools/design-lab/gravity.html) — experimental FW-DOM-001 vector model; open locally.
+
+[Space experiment](../../../tools/design-lab/space.html) — experimental FW-DOM-002 effective-distance model; open locally.
