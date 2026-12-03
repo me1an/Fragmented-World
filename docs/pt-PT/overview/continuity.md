@@ -11,3 +11,5 @@ Branch de integração criada: `development`; branch de trabalho `docs/game-desi
 Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidatos, resolver sobreposições, validar gameplay e autonomia, selecionar oito e quatro clássicos; depois aprofundar criação, progressão, monstros e bosses. Não converter simulações em regras sem aprovação.
 
 2026-12-03 — Proposta FW-PROP-001 registada para revisão dos quinze domínios. Próximo passo: discutir fronteiras e validar autonomia antes de selecionar catálogo. Nenhuma aprovação nova. [FW-PROP-001](../game-design/artifact-domain-boundaries.md).
+
+2026-12-03 — FW-DOM-001: Gravidade, sete operações candidatas, limites e experiência vetorial. Nenhuma nova aprovação; validação de combate real pendente. Próximo domínio: Espaço. [FW-DOM-001](../game-design/domains/gravity.md).

@@ -9,3 +9,5 @@ Descarrega ou clona a branch e abre `tools/design-lab/index.html` num navegador.
 Experiências: criação de habilidade; cinco pilares; capacidade, reserva e Ressonância; Sintonia; contribuição coletiva; ameaça de monstros e bosses; seleção de quatro artefactos; distribuição de fragmentos por zona.
 
 [Inventário dos recursos visuais](../../../assets/concepts/README.md) · [HTML](../../../tools/design-lab/index.html).
+
+[Experiência de Gravidade](../../../tools/design-lab/gravity.html) — modelo vetorial experimental FW-DOM-001; abrir localmente.

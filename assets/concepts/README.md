@@ -9,3 +9,5 @@ FW-AST-001 · Concept / Conceito · All SVG originals created for this documenta
 - [Power studio / Estúdio de Poder](skill-creation.svg) — 1200 × 460, SVG, concept / conceito
 - [Attunement / Sintonia](attunement-ladder.svg) — 1200 × 460, SVG, concept / conceito
 - [Boss progression / Progressão](boss-threat.svg) — 1200 × 460, SVG, concept / conceito
+
+- [Gravity field / Campo gravitacional](gravity-field.svg) — 1200 × 460, SVG, FW-DOM-001, concept / conceito.

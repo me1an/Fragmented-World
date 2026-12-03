@@ -9,3 +9,5 @@ Download or clone the branch and open `tools/design-lab/index.html` in a browser
 Experiments: skill creation; five pillars; capacity, reserve and Resonance; Attunement; collective contribution; enemy and boss threat; selection of four artefacts; fragment placement by region.
 
 [Visual asset inventory](../../../assets/concepts/README.md) · [HTML](../../../tools/design-lab/index.html).
+
+[Gravity experiment](../../../tools/design-lab/gravity.html) — experimental FW-DOM-001 vector model; open locally.

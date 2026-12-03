@@ -13,3 +13,8 @@ Estado: validação parcial. 11 verificações de modelo JavaScript puro executa
 - Eficiência diminui custo: PASS
 - Fragmento avançado não pertence a região inicial: PASS
 - Região avançada admite fragmento avançado: PASS
+
+
+## FW-DOM-001
+
+Cinco verificações de um modelo vetorial JavaScript equivalente executadas: atração, repulsão, direção 90°, neutralização e resistência total; 5/5 passaram. O ficheiro HTML não foi executado no navegador. Não é validação de combate.

@@ -37,3 +37,7 @@ Para cada candidato: demonstrar dano e defesa autónomos contra boss resistente 
 Recomendação preliminar para análise: Gravidade, Espaço, Tempo, Matéria, Energia (condicional), Vida, Mente (condicional), Entropia. Não é uma seleção fechada dos oito; não escolher os quatro clássicos antes de validar todos os candidatos relevantes. A classificação de possíveis técnicas é hipótese, não rejeição.
 
 Referências: [Artefactos](../systems/artifacts.md) · [Registo integral](../archive/pr-6/discussion-log.pt-PT.md) · [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6).
+
+## Análise individual
+
+- [FW-DOM-001 — Gravidade](domains/gravity.md) — proposta em discussão.

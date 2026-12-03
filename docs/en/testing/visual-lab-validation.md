@@ -13,3 +13,8 @@ Status: partial validation. 11 pure JavaScript model assertions executed during 
 - mastery efficiency decreases cost: PASS
 - advanced fragment not placed in initial region: PASS
 - advanced region supports advanced fragment: PASS
+
+
+## FW-DOM-001
+
+Five checks of an equivalent JavaScript vector model executed: attraction, repulsion, 90° orientation, neutralization and full resistance; 5/5 passed. HTML file not executed in browser. Not combat validation.

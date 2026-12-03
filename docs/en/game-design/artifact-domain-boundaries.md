@@ -37,3 +37,7 @@ For each candidate: demonstrate autonomous damage and defence against control-re
 Preliminary recommendation for analysis: Gravity, Space, Time, Matter, Energy (conditional), Life, Mind (conditional), Entropy. This is not a final selection of eight; do not choose the classic four before validating relevant candidates. Possible technique classification is a hypothesis, not a rejection.
 
 References: [Artefacts](../systems/artifacts.md) · [Complete log](../archive/pr-6/discussion-log.md) · [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6).
+
+## Individual analysis
+
+- [FW-DOM-001 — Gravity](domains/gravity.md) — proposal under discussion.
