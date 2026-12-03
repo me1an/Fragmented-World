@@ -27,3 +27,5 @@ Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidato
 2026-12-03 — FW-PROP-003: utilizador propõe transferência experimental de poder para pré-visualizar equipamento antes de equipar. Estação de Ressonância (nome provisório), comparação e teste sem integração definitiva propostos; custos e regras em aberto.
 
 2026-12-03 — FW-PROP-003: utilizador propõe peça de armadura original própria de cada artefacto como origem de toda a manifestação. Núcleo de Manifestação (nome provisório); correspondências e regras em discussão.
+
+2026-12-03 — FW-PROP-003: questão do utilizador sobre múltiplos artefactos ligados em expansões; proposta de distinguir posse, ligação e manifestação ativa, preservando a exclusividade durante a Fragmentação. Convergência simultânea e regras em aberto.

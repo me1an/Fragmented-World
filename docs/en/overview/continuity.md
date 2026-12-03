@@ -27,3 +27,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-PROP-003: user proposes experimental power transfer to preview equipment before equipping. Resonance Station (working name), comparison and testing without permanent integration proposed; costs and rules open.
 
 2026-12-03 — FW-PROP-003: user proposes each artefact's own original armour piece as the origin of all manifestation. Manifestation Core (working name); mappings and rules under discussion.
+
+2026-12-03 — FW-PROP-003: user asks about multiple linked artefacts in expansions; proposal distinguishes possession, linkage and active manifestation while preserving Fragmentation exclusivity. Simultaneous convergence and rules remain open.
