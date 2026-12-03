@@ -29,3 +29,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-PROP-003: user proposes each artefact's own original armour piece as the origin of all manifestation. Manifestation Core (working name); mappings and rules under discussion.
 
 2026-12-03 — FW-PROP-003: user asks about multiple linked artefacts in expansions; proposal distinguishes possession, linkage and active manifestation while preserving Fragmentation exclusivity. Simultaneous convergence and rules remain open.
+
+2026-12-03 — FW-PROP-003: modular visual proposal for complete manifestation with 1–6 artefacts; 60 logical representation units, preserved origins and shared network. Limit, slots and 3D design not approved.
