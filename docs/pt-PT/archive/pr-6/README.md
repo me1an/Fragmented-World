@@ -1,0 +1,3 @@
+**ID:** FW-SRC-001 · **Estado:** Arquivo imutável · **Âmbito:** Fragmented World · **Fonte:** [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6) · 71a985c
+
+Cópia integral, sem alterações, dos 124 registos do ficheiro original. A numeração não contém LOG-035. Os links relativos originais apontam para o repositório central, não para este arquivo; consultar [origem fixada](https://github.com/me1an/Game-Development-Standards/tree/71a985cd93c6dabb6e6e9960538497ca85289132/decisions). Não é uma segunda fonte normativa. [Registo integral](discussion-log.pt-PT.md) · [Outro idioma](../../../en/archive/pr-6/discussion-log.md).

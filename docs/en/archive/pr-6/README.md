@@ -1,0 +1,3 @@
+**ID:** FW-SRC-001 · **Status:** Immutable archive · **Scope:** Fragmented World · **Source:** [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6) · 71a985c
+
+Complete, unchanged copy of all 124 original entries. LOG-035 is absent. Original relative links refer to the central repository, not this archive; use [pinned source](https://github.com/me1an/Game-Development-Standards/tree/71a985cd93c6dabb6e6e9960538497ca85289132/decisions). This is not a second normative authority. [Complete record](discussion-log.md) · [Other language](../../../pt-PT/archive/pr-6/discussion-log.pt-PT.md).
