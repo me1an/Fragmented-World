@@ -21,3 +21,5 @@ Central index; planning documentation, not implementation.
 - [Adoption and continuity](overview/continuity.md)
 
 - [Fifteen-artefact approval checklist](game-design/artifact-approval-checklist.md)
+
+- [Artefact-linked weapons and equipment proposal](game-design/artifact-equipment.md)

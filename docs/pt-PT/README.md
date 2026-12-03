@@ -21,3 +21,5 @@
 - [Adoção e continuidade](overview/continuity.md)
 
 - [Checklist de aprovação dos 15 artefactos](game-design/artifact-approval-checklist.md)
+
+- [Proposta de armas e equipamento ligado ao artefacto](game-design/artifact-equipment.md)

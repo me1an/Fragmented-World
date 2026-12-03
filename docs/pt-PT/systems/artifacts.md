@@ -17,3 +17,5 @@ LOG-20261130-015, LOG-20261130-016, LOG-20261130-017, LOG-20261130-018, LOG-2026
 ## Proposta de aprofundamento
 
 [FW-PROP-001 — Identidade e fronteiras dos quinze domínios](../game-design/artifact-domain-boundaries.md) — em discussão, não aprovado.
+
+[FW-PROP-003 — Equipamento ligado ao artefacto](../game-design/artifact-equipment.md) — em discussão.

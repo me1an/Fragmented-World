@@ -17,3 +17,5 @@ LOG-20261130-015, LOG-20261130-016, LOG-20261130-017, LOG-20261130-018, LOG-2026
 ## Further design proposal
 
 [FW-PROP-001 — Identity and boundaries of the fifteen domains](../game-design/artifact-domain-boundaries.md) — under discussion, not approved.
+
+[FW-PROP-003 — Artefact-linked equipment](../game-design/artifact-equipment.md) — under discussion.

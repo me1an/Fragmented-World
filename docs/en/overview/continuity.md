@@ -19,3 +19,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-DOM-003: Time; combat direction accepted after “esta bem”, six operations and five ability examples proposed. Control/damage resistance experiment. No catalogue selection or formula approved. Next domain: Matter. [FW-DOM-003](../game-design/domains/time.md).
 
 2026-12-03 — FW-PROP-002: matrix of fifteen candidates, purpose, capabilities, combat, puzzle, racing, limits and checklist; 0/15 full approvals. Next: user review, no premature selection of eight. [FW-PROP-002](../game-design/artifact-approval-checklist.md).
+
+2026-12-03 — FW-PROP-003: request for equipment/weapons linked to artefact; hybrid model recommended, alternatives and examples, no approval. Review alongside fifteen-domain checklist. [FW-PROP-003](../game-design/artifact-equipment.md).
