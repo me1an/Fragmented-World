@@ -23,3 +23,5 @@ Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidato
 2026-12-03 — FW-PROP-003: pedido de equipamento/armas com ligação ao artefacto; modelo híbrido recomendado, alternativas e exemplos, sem aprovação. Revisão em paralelo com checklist dos quinze domínios. [FW-PROP-003](../game-design/artifact-equipment.md).
 
 2026-12-03 — FW-PROP-003: revisão do híbrido integrado/manifestado, sem equipamento físico independente; benefícios ocultos até equipar ou revelar em local especial. Proposta em discussão; regras por definir.
+
+2026-12-03 — FW-PROP-003: utilizador propõe transferência experimental de poder para pré-visualizar equipamento antes de equipar. Estação de Ressonância (nome provisório), comparação e teste sem integração definitiva propostos; custos e regras em aberto.

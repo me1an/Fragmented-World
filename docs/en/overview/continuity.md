@@ -23,3 +23,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-PROP-003: request for equipment/weapons linked to artefact; hybrid model recommended, alternatives and examples, no approval. Review alongside fifteen-domain checklist. [FW-PROP-003](../game-design/artifact-equipment.md).
 
 2026-12-03 — FW-PROP-003: revised integrated/manifested hybrid without standalone physical equipment; benefits hidden until equipping or revelation at a special location. Proposal under discussion; rules TBD.
+
+2026-12-03 — FW-PROP-003: user proposes experimental power transfer to preview equipment before equipping. Resonance Station (working name), comparison and testing without permanent integration proposed; costs and rules open.
