@@ -1,0 +1,11 @@
+[English](../../en/overview/continuity.md)
+
+# Adoção e continuidade
+
+**ID:** FW-CONT-001 · **Estado:** Adoção inicial em revisão · **Âmbito:** Fragmented World · **Fonte:** [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6) · 71a985c
+
+Normas adotadas como referência pelo pedido do utilizador: Game Development Standards v1.0.0 (27/11/2026). RO-002/003, DOC-001/010/012, GD-018, GIT-002/003/004/008, AST-004/012/019. Fonte central: [normas](https://github.com/me1an/Game-Development-Standards/tree/main).
+
+Branch de integração criada: `development`; branch de trabalho `docs/game-design-encyclopedia`. Main permanece intocada; revisão e autorização explícita antes de integração em main. Sem release. Motor e licenciamento legal por decidir; LICENSE não inventada. Proteção técnica não verificada.
+
+Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidatos, resolver sobreposições, validar gameplay e autonomia, selecionar oito e quatro clássicos; depois aprofundar criação, progressão, monstros e bosses. Não converter simulações em regras sem aprovação.

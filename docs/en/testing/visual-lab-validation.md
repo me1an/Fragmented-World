@@ -1,0 +1,15 @@
+# FW-VAL-001 — Prototype model checks
+
+Status: partial validation. 11 pure JavaScript model assertions executed during preparation, all passed. Browser rendering and interactive usability not executed; review manually. No production engine tests applicable. Source IDs verified in both archives (124 each). 
+
+- learned skill passes: PASS
+- insufficient reserve fails: PASS
+- insufficient resonance fails: PASS
+- knowledge gate: PASS
+- reserve exceeds max invalid: PASS
+- collective no ally compensation: PASS
+- collective all qualify: PASS
+- relative threat declines: PASS
+- mastery efficiency decreases cost: PASS
+- advanced fragment not placed in initial region: PASS
+- advanced region supports advanced fragment: PASS

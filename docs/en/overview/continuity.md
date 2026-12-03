@@ -1,0 +1,11 @@
+[Português (Portugal)](../../pt-PT/overview/continuity.md)
+
+# Adoption and continuity
+
+**ID:** FW-CONT-001 · **Status:** Initial adoption under review · **Scope:** Fragmented World · **Source:** [PR #6](https://github.com/me1an/Game-Development-Standards/pull/6) · 71a985c
+
+Standards applied as reference at user request: Game Development Standards v1.0.0 (2026-11-27). RO-002/003, DOC-001/010/012, GD-018, GIT-002/003/004/008, AST-004/012/019. Central source: [standards](https://github.com/me1an/Game-Development-Standards/tree/main).
+
+Integration branch created: `development`; working branch `docs/game-design-encyclopedia`. Main untouched; review and explicit authorization before main integration. No release. Engine and legal licensing TBD; LICENSE not invented. Technical protection not verified.
+
+Next step: LOG-125. Define identity and boundaries of 15 candidate domains, resolve overlap, validate gameplay and autonomy, select eight and four classic domains; then deepen creation, progression, enemies and bosses. Do not convert simulations into rules without approval.
