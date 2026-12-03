@@ -13,3 +13,5 @@ Experiments: skill creation; five pillars; capacity, reserve and Resonance; Attu
 [Gravity experiment](../../../tools/design-lab/gravity.html) — experimental FW-DOM-001 vector model; open locally.
 
 [Space experiment](../../../tools/design-lab/space.html) — experimental FW-DOM-002 effective-distance model; open locally.
+
+[Time experiment](../../../tools/design-lab/time.html) — experimental FW-DOM-003 model; open locally.

@@ -13,3 +13,5 @@ Experiências: criação de habilidade; cinco pilares; capacidade, reserva e Res
 [Experiência de Gravidade](../../../tools/design-lab/gravity.html) — modelo vetorial experimental FW-DOM-001; abrir localmente.
 
 [Experiência de Espaço](../../../tools/design-lab/space.html) — modelo experimental de distância efetiva FW-DOM-002; abrir localmente.
+
+[Experiência de Tempo](../../../tools/design-lab/time.html) — modelo experimental FW-DOM-003; abrir localmente.

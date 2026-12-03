@@ -15,3 +15,5 @@ Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidato
 2026-12-03 — FW-DOM-001: Gravidade, sete operações candidatas, limites e experiência vetorial. Nenhuma nova aprovação; validação de combate real pendente. Próximo domínio: Espaço. [FW-DOM-001](../game-design/domains/gravity.md).
 
 2026-12-03 — FW-DOM-002: Espaço, seis operações candidatas, limites e experiência de distância efetiva. Nenhuma nova aprovação; validação de combate real pendente. Próximo domínio: Tempo. [FW-DOM-002](../game-design/domains/space.md).
+
+2026-12-03 — FW-DOM-003: Tempo; direção de combate aceite após resposta «esta bem», seis operações e cinco exemplos de habilidades propostos. Experiência de resistência ao controlo/dano. Nenhuma seleção de catálogo nem fórmula aprovada. Próximo domínio: Matéria. [FW-DOM-003](../game-design/domains/time.md).

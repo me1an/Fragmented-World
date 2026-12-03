@@ -15,3 +15,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-DOM-001: Gravity, seven candidate operations, boundaries and vector experiment. No new approval; actual combat validation pending. Next domain: Space. [FW-DOM-001](../game-design/domains/gravity.md).
 
 2026-12-03 — FW-DOM-002: Space, six candidate operations, boundaries and effective-distance experiment. No new approval; actual combat validation pending. Next domain: Time. [FW-DOM-002](../game-design/domains/space.md).
+
+2026-12-03 — FW-DOM-003: Time; combat direction accepted after “esta bem”, six operations and five ability examples proposed. Control/damage resistance experiment. No catalogue selection or formula approved. Next domain: Matter. [FW-DOM-003](../game-design/domains/time.md).

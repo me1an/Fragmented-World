@@ -23,3 +23,8 @@ Cinco verificações de um modelo vetorial JavaScript equivalente executadas: at
 ## FW-DOM-002
 
 Seis verificações da função JavaScript pura de distância incorporada em space.html executadas: normal, aproximação, afastamento, conexão elegível, destino inválido e checkpoints não cumpridos; 6/6 passaram. Renderização no navegador e gameplay não validados.
+
+
+## FW-DOM-003
+
+Sete verificações da função JavaScript pura incorporada em time.html executadas: imunidade ao controlo, dano independente, estase ideal, desaceleração parcial, mitigação parcial e total de dano e ritmo normal; 7/7 passaram. Navegador e combate real não validados.

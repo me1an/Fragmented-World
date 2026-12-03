@@ -43,3 +43,5 @@ References: [Artefacts](../systems/artifacts.md) · [Complete log](../archive/pr
 - [FW-DOM-001 — Gravity](domains/gravity.md) — proposal under discussion.
 
 - [FW-DOM-002 — Space](domains/space.md) — proposal under discussion.
+
+- [FW-DOM-003 — Time](domains/time.md) — combat direction accepted; details proposed.

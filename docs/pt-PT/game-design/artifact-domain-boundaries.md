@@ -43,3 +43,5 @@ Referências: [Artefactos](../systems/artifacts.md) · [Registo integral](../arc
 - [FW-DOM-001 — Gravidade](domains/gravity.md) — proposta em discussão.
 
 - [FW-DOM-002 — Espaço](domains/space.md) — proposta em discussão.
+
+- [FW-DOM-003 — Tempo](domains/time.md) — direção de combate aceite; detalhes propostos.

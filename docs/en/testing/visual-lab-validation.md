@@ -23,3 +23,8 @@ Five checks of an equivalent JavaScript vector model executed: attraction, repul
 ## FW-DOM-002
 
 Six assertions of the exact pure JavaScript distance function embedded in space.html executed: normal, contraction, expansion, eligible connection, invalid destination and unmet checkpoints; 6/6 passed. Browser rendering and gameplay not validated.
+
+
+## FW-DOM-003
+
+Seven assertions of the exact pure JavaScript function embedded in time.html executed: control immunity, independent damage, ideal stasis, partial slowing, partial and total damage mitigation and normal rate; 7/7 passed. Browser and actual combat not validated.
