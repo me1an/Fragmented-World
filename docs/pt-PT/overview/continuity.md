@@ -9,3 +9,5 @@ Normas adotadas como referência pelo pedido do utilizador: Game Development Sta
 Branch de integração criada: `development`; branch de trabalho `docs/game-design-encyclopedia`. Main permanece intocada; revisão e autorização explícita antes de integração em main. Sem release. Motor e licenciamento legal por decidir; LICENSE não inventada. Proteção técnica não verificada.
 
 Próximo passo: LOG-125. Definir identidade e limites dos 15 domínios candidatos, resolver sobreposições, validar gameplay e autonomia, selecionar oito e quatro clássicos; depois aprofundar criação, progressão, monstros e bosses. Não converter simulações em regras sem aprovação.
+
+2026-12-03 — Proposta FW-PROP-001 registada para revisão dos quinze domínios. Próximo passo: discutir fronteiras e validar autonomia antes de selecionar catálogo. Nenhuma aprovação nova. [FW-PROP-001](../game-design/artifact-domain-boundaries.md).

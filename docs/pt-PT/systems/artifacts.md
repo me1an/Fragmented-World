@@ -13,3 +13,7 @@
 ## Rastreabilidade
 
 LOG-20261130-015, LOG-20261130-016, LOG-20261130-017, LOG-20261130-018, LOG-20261130-019, LOG-20261130-027, LOG-20261130-028, LOG-20261130-045, LOG-20261130-046, LOG-20261130-047, LOG-20261130-048, LOG-20261130-049, LOG-20261130-117, LOG-20261130-118, LOG-20261130-119, LOG-20261130-120, LOG-20261130-121, LOG-20261130-122, LOG-20261130-123, LOG-20261130-124, LOG-20261130-125. [Registo integral e evidência](../archive/pr-6/discussion-log.pt-PT.md) · [Índice](../decisions/discussion-index.md) · [Laboratório](../guides/visual-lab.md).
+
+## Proposta de aprofundamento
+
+[FW-PROP-001 — Identidade e fronteiras dos quinze domínios](../game-design/artifact-domain-boundaries.md) — em discussão, não aprovado.

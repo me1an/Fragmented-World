@@ -9,3 +9,5 @@ Standards applied as reference at user request: Game Development Standards v1.0.
 Integration branch created: `development`; working branch `docs/game-design-encyclopedia`. Main untouched; review and explicit authorization before main integration. No release. Engine and legal licensing TBD; LICENSE not invented. Technical protection not verified.
 
 Next step: LOG-125. Define identity and boundaries of 15 candidate domains, resolve overlap, validate gameplay and autonomy, select eight and four classic domains; then deepen creation, progression, enemies and bosses. Do not convert simulations into rules without approval.
+
+2026-12-03 — Proposal FW-PROP-001 recorded for review of fifteen domains. Next: discuss boundaries and validate autonomy before selecting catalogue. No new approval. [FW-PROP-001](../game-design/artifact-domain-boundaries.md).
