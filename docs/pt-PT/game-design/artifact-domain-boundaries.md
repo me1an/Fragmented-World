@@ -45,3 +45,5 @@ Referências: [Artefactos](../systems/artifacts.md) · [Registo integral](../arc
 - [FW-DOM-002 — Espaço](domains/space.md) — proposta em discussão.
 
 - [FW-DOM-003 — Tempo](domains/time.md) — direção de combate aceite; detalhes propostos.
+
+[FW-PROP-002 — Checklist de aprovação dos quinze artefactos](artifact-approval-checklist.md).

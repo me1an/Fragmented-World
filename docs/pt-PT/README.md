@@ -19,3 +19,5 @@
 - [Monstros, bosses e ameaça](systems/enemies-bosses.md)
 - [Simuladores e ilustrações](guides/visual-lab.md)
 - [Adoção e continuidade](overview/continuity.md)
+
+- [Checklist de aprovação dos 15 artefactos](game-design/artifact-approval-checklist.md)

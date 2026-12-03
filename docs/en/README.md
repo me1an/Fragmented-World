@@ -19,3 +19,5 @@ Central index; planning documentation, not implementation.
 - [Enemies, bosses and threat](systems/enemies-bosses.md)
 - [Simulators and illustrations](guides/visual-lab.md)
 - [Adoption and continuity](overview/continuity.md)
+
+- [Fifteen-artefact approval checklist](game-design/artifact-approval-checklist.md)

@@ -17,3 +17,5 @@ Next step: LOG-125. Define identity and boundaries of 15 candidate domains, reso
 2026-12-03 — FW-DOM-002: Space, six candidate operations, boundaries and effective-distance experiment. No new approval; actual combat validation pending. Next domain: Time. [FW-DOM-002](../game-design/domains/space.md).
 
 2026-12-03 — FW-DOM-003: Time; combat direction accepted after “esta bem”, six operations and five ability examples proposed. Control/damage resistance experiment. No catalogue selection or formula approved. Next domain: Matter. [FW-DOM-003](../game-design/domains/time.md).
+
+2026-12-03 — FW-PROP-002: matrix of fifteen candidates, purpose, capabilities, combat, puzzle, racing, limits and checklist; 0/15 full approvals. Next: user review, no premature selection of eight. [FW-PROP-002](../game-design/artifact-approval-checklist.md).
